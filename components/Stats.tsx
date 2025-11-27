@@ -114,19 +114,19 @@ const MetricItem = ({ metric }: { metric: typeof metrics[number] }) => {
 
 export default function Stats() {
     return (
-            <section className="w-full max-w-5xl py-20 bg-white rounded-3xl shadow-xl overflow-hidden">
-                <div className="max-w-4xl mx-auto px-6">
-                    <div className="text-center mb-12">
-                        <h2 className="text-3xl font-bold text-slate-800">Our Impact</h2>
-                        <p className="text-slate-500 mt-2">delivering results consistently</p>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 gap-8">
-                        {metrics.map((metric, index) => (
-                            <MetricItem key={index} metric={metric} />
-                        ))}
-                    </div>
+        <section className="w-full py-20 bg-white rounded-3xl shadow-xl overflow-hidden">
+            <div className="mx-auto max-w-7xl px-6 lg:px-8">
+                <div className="text-center mb-10">
+                    <h2 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">Our Impact</h2>
+                    <p className="mt-4 text-lg leading-8 text-slate-600">delivering results consistently</p>
                 </div>
-            </section>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                    {metrics.map((metric, index) => (
+                        <MetricItem key={index} metric={metric} />
+                    ))}
+                </div>
+            </div>
+        </section>
     );
 }
